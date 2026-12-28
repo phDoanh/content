@@ -2,17 +2,5 @@
 !.obsidian/snippets/
 !.obsidian/snippets/**
 
-.infio_json_db/*
-_infio_prompts/*
-
 private/*
-
-# blog pipeline
-.agents/skills/*/reports/
-skills/*/reports/
-blog-config.json
-
-# AI Agent related files
-AGENTS.md
-.agents/
 .claudian/
