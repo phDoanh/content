@@ -3,7 +3,7 @@ title: "Vì sao rebase và squash trước pull request cần force-push?"
 description: "Rebase và squash nhánh tính năng trước khi mở pull request khiến nhánh đã push cần force-push. Tìm hiểu vì sao Git tạo lại commit và cách xử lý xung đột."
 permalink: ""
 lang: vi
-publish: false
+publish: true
 updated: 2026-12-29
 tags:
   - GenAI
@@ -17,6 +17,8 @@ cssclasses:
 socialDescription: "Vì sao rebase và squash trước pull request cần force-push? Tìm hiểu lý do và cách xử lý xung đột."
 socialImage: ""
 ---
+
+%%wtb-lang%% Ngôn ngữ khác: [[git-rebase-force-push|日本語]]
 
 Rebase rồi squash nhánh tính năng trước khi mở pull request sẽ khiến nhánh đã push cần force-push. Đó là vì rebase không di chuyển commit cũ mà tạo lại commit mới, khiến lịch sử trên remote bị lệch. Force-push là thao tác ghi đè lịch sử, nên cần hiểu rõ mình đang viết lại những gì trước khi dùng.
 

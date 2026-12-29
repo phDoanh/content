@@ -18,6 +18,8 @@ socialDescription: "rebase と squash の後に force-push が必要になるの
 socialImage: ""
 ---
 
+%%wtb-lang%% 他の言語: [[git-rebase-force-push.vi|Tiếng Việt]]
+
 pull request を開く前に feature branch を rebase して squash すると、push 済みの branch では force-push が必要になります。rebase は既存の commit をそのまま動かすのではなく、新しい commit を作り直すため、remote 上の履歴とずれてしまうからです。force-push は履歴の上書きなので、何を書き換えるのかを理解してから使います。
 
 ## pull request の前に feature branch を rebase する
