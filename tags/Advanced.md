@@ -16,5 +16,5 @@ Trình độ này dành cho những người muốn làm chủ các giải pháp
 
 <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 20px">
   <span>❮ <a href="Intermediate" class="internal tag-link">Intermediate</a></span>
-  <span><a href="Expert" class="internal tag-link">Expert</a> ❯</span>
+  <span>Expert</span>
 </div>
